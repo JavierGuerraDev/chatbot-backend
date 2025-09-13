@@ -1,0 +1,140 @@
+{
+  "categories": {
+    "glampings": [
+      {
+        "name": "Domo Glamping Reserva Los Cucharos",
+        "affiliate_url": "https://tidd.ly/4pvXX6W"
+      },
+      {
+        "name": "Glamping Reserva del Roble",
+        "affiliate_url": "https://tidd.ly/4pvYlSW"
+      },
+      {
+        "name": "La Colina Resort SAS",
+        "affiliate_url": "https://tidd.ly/4pgmVHf"
+      },
+      {
+        "name": "Ocobos Glamping",
+        "affiliate_url": "https://tidd.ly/3K2qWih"
+      },
+      {
+        "name": "Eco Boutique Naranjo",
+        "affiliate_url": "https://tidd.ly/4697yHS"
+      }
+    ],
+    "eco_hoteles": [
+      {
+        "name": "Ecohotel Monteverde",
+        "affiliate_url": "https://tidd.ly/489wX6I"
+      },
+      {
+        "name": "Tambo Eco Hotel",
+        "affiliate_url": "https://tidd.ly/4gnJaqO"
+      },
+      {
+        "name": "Eco Boutique House",
+        "affiliate_url": "https://tidd.ly/47CrWna"
+      },
+      {
+        "name": "Eco Hostel y Cabañas Duck House",
+        "affiliate_url": "https://tidd.ly/46uSuFI"
+      },
+      {
+        "name": "Eco Hotel Hogar en la Montaña Home Sweet Home",
+        "affiliate_url": "https://tidd.ly/3JTJoJX"
+      }
+    ],
+    "hoteles_boutique": [
+      {
+        "name": "Home Boutique Natural Paradise",
+        "affiliate_url": "https://tidd.ly/4nlrJJt"
+      },
+      {
+        "name": "Awesome Private Design House La Vega Close Bogotá",
+        "affiliate_url": "https://tidd.ly/3JVYZbR"
+      },
+      {
+        "name": "Shambhala Ecohotel Boutique La Vega",
+        "affiliate_url": "https://tidd.ly/41LgIJe"
+      },
+      {
+        "name": "La Finestra Spa Hotel Boutique",
+        "affiliate_url": "https://tidd.ly/4gifdZ7"
+      },
+      {
+        "name": "Lodges Boutique La Nuit",
+        "affiliate_url": "https://tidd.ly/46f3ohs"
+      }
+    ],
+    "cabanas": [
+      {
+        "name": "Magma Eco Hotel Cabañas",
+        "affiliate_url": "https://tidd.ly/4nnojGb"
+      },
+      {
+        "name": "Cabañas Bellavista La Vega",
+        "affiliate_url": "https://tidd.ly/42mrsOr"
+      },
+      {
+        "name": "Cabaña Atardecer con Vista al Río",
+        "affiliate_url": "https://tidd.ly/4mXAgCR"
+      },
+      {
+        "name": "Cabaña en el Campo",
+        "affiliate_url": "https://tidd.ly/3JXoFF2"
+      },
+      {
+        "name": "Entremonte Cabañas",
+        "affiliate_url": "https://tidd.ly/3Kh2fi4"
+      }
+    ],
+    "fincas": [
+      {
+        "name": "Finca Pozo Azul",
+        "affiliate_url": "https://tidd.ly/3JTKPYR"
+      },
+      {
+        "name": "Finca Altamira",
+        "affiliate_url": "https://tidd.ly/45W7P22"
+      },
+      {
+        "name": "Finca El Remanso La Vega",
+        "affiliate_url": "https://tidd.ly/3VcZLnn"
+      },
+      {
+        "name": "Finca Casa Real La Vega",
+        "affiliate_url": "https://tidd.ly/4ntU6FI"
+      },
+      {
+        "name": "Finca Villa Julia",
+        "affiliate_url": "https://tidd.ly/3VF2RAG"
+      }
+    ],
+    "hoteles": [
+      {
+        "name": "Hotel Nativos",
+        "affiliate_url": "https://tidd.ly/42mSe9i"
+      },
+      {
+        "name": "Hotel Casa Moreno La Vega",
+        "affiliate_url": "https://tidd.ly/4ng08Kp"
+      },
+      {
+        "name": "Hotel Caribe La Vega",
+        "affiliate_url": "https://tidd.ly/4m8PmEg"
+      },
+      {
+        "name": "Hotel Glass Las Vegas",
+        "affiliate_url": "https://tidd.ly/45Ycrof"
+      },
+      {
+        "name": "Hotel Santo Lomo",
+        "affiliate_url": "https://tidd.ly/3JPa7rc"
+      }
+    ]
+  },
+  "search_link": {
+    "description": "Todos los hoteles en La Vega (Booking + afiliado)",
+    "affiliate_url": "https://www.booking.com/searchresults.es.html?city=-594942&aid=1797350"
+  }
+}
